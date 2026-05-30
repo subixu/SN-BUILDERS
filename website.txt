@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subiksha Nithesh Builders | Constructing the future</title>
+    <meta name="description" content="SN Builders specializes in quality construction services with a focus on reliable planning, approvals, and modern building solutions.">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <!-- Replace logo.png with the actual cropped logo image -->
+                    <img src="assets/images/logo.png" alt="SNB Logo" onerror="this.style.display='none'; document.getElementById('fallback-text-logo').style.display='block';">
+                    <div id="fallback-text-logo" class="logo-text" style="display:none;">
+                        S<span>N</span>B
+                    </div>
+                </a>
+            </div>
+            
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Constructing the <span>Future</span></h1>
+                <p>Quality construction services with a focus on reliable planning, approvals, and modern building solutions.</p>
+                <div class="btn-group">
+                    <a href="projects.html" class="btn btn-primary">Our Projects</a>
+                    <a href="contact.html" class="btn">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Featured Services Section -->
+    <section class="section features">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-calculator feature-icon"></i>
+                    <h3>Estimation</h3>
+                    <p>Accurate and transparent cost estimations for your dream projects to ensure smooth financial planning.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-file-signature feature-icon"></i>
+                    <h3>Building Approval</h3>
+                    <p>Hassle-free building approvals handling all the necessary paperwork and legal compliance.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-hard-hat feature-icon"></i>
+                    <h3>Construction</h3>
+                    <p>Premium quality construction using modern solutions, ensuring durability and luxurious aesthetics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>SN Builders</h3>
+                    <p>Constructing the future with trust and quality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Our Projects</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Plot No. 16A, Pranav Orchid Mini Township, Salamangalam, Padappai, Chennai - 601 301.</li>
+                        <li><i class="fas fa-phone"></i> +91 8610787034<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+91 9159464124</li>
+                        <li><i class="fas fa-envelope"></i> subikchithu@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Subiksha Nithesh Builders. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Action Buttons -->
+    <div class="fab-container">
+        <!-- Call Button -->
+        <a href="tel:+918610787034" class="fab fab-call" title="Call Us">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/918610787034" class="fab fab-whatsapp" target="_blank" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
